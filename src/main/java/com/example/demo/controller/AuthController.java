@@ -79,6 +79,7 @@ public class AuthController {
     }
 
     // ================= STUDENTS =================
+    //added successfully by Aaftaab
     @GetMapping("/students")
     public List<User> getStudents() {
         return repo.findAll()
